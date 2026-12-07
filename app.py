@@ -4,7 +4,7 @@ import pandas as pd
 import streamlit as st
 from recommender import (RIASEC_KEYS, quiz_items, riasec_scores, build_row, top_k, filter_schools, explain)
 
-GREEN, BROWN, BEIGE, WHITE = "#CFE1E2", "#341F1A", "#827B63", "#FFF8E7"
+GREEN, BROWN, BEIGE, WHITE = "#4F513A", "#341F1A", "#FFF8E7", "#827B63",
 MODEL_FILE, SCHOOL_FILE, IMPORTANCE_FILE = "course_model.joblib", "schools.csv", "feature_importance.json"
 
 st.set_page_config(page_title="CourseMatch Mindoro", page_icon="🎓", layout="centered")
